@@ -27,15 +27,14 @@ data cleaning, feature engineering and machine learning.
 
 📂 Project Structure
 
-House-Price-Prediction/
-│
-├── housing.csv
-├── model.pkl
-├── pipeline.pkl
-├── input.csv
-├── main.py
-├── requirements.txt
-└── README.md
+House-Price-Prediction
+housing.csv-->
+model.pkl-->
+pipeline.pkl -->
+input.csv-->
+main.py-->
+requirements.txt-->
+README.md
 
 ⚙️ Machine Learning Workflow
 
